@@ -14,6 +14,8 @@
         `<li>Message</li>`
     `}`
 `</ul>`
+
+
 ViewBag only transfers data from controller to view, not visa-versa. ViewBag values will be null if redirection occurs.
 
 You can use ViewBag objects for small amounts of data, transferring it from the controller to the view. It will work well for such cases as:
