@@ -24,12 +24,7 @@ Widgets
 Aggregated data
 In the case of ASP.NET  MVC, you have three ways to pass data from the controller to the view. These are
 
-ViewBag,
-ViewData and
-TempData.
+* ViewBag,
+* ViewData and
+* TempData.
 
-
-
-Filter pages by title
-Pages
-
