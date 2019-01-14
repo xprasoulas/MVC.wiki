@@ -9,7 +9,7 @@
 στα View στον HelloName.cshtml έχουμε μια unordered list με μια επανάληψη
 
 <ul>
-    `@for (int i = 1; i < numHellos; i++)`
+    @for (int i = 1; i < numHellos; i++)
 
     {
         <li>Message</li>
