@@ -8,13 +8,13 @@
  }
 στα View στον HelloName.cshtml έχουμε μια unordered list με μια επανάληψη
 
-`<ul>`
+<ul>
     `@for (int i = 1; i < numHellos; i++)`
 
     {
-        `<li>Message</li>`
+        <li>Message</li>
     }
-`</ul>`
+</ul>
 
 
 ViewBag only transfers data from controller to view, not visa-versa. ViewBag values will be null if redirection occurs.
