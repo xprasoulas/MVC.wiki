@@ -1,6 +1,7 @@
 Στον Controller έχουμε ένα action με 2 παραμέτρους
 
 `public ActionResult HelloName(string name, int numHellos = 20)`
+
         `{`
             `ViewBag.Message = "Hello " + name;`
             `ViewBag.NumHellos = numHellos;`
